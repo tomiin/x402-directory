@@ -1,0 +1,12 @@
+{
+  "name": "x402-directory",
+  "version": "0.0.1",
+  "description": "The discovery registry for pay-per-call x402 APIs on Base.",
+  "type": "module",
+  "license": "MIT",
+  "author": "tomiin",
+  "keywords": ["base", "x402", "onchain", "ai-agents", "web3"],
+  "scripts": {
+    "dev": "echo \"x402-directory — early design, see README.md\""
+  }
+}
